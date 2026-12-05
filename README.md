@@ -161,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/sudhakar-1104/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0040-combination-sum-ii](https://github.com/sudhakar-1104/Leetcode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/sudhakar-1104/Leetcode/tree/master/0046-permutations) |
+| [0052-n-queens-ii](https://github.com/sudhakar-1104/Leetcode/tree/master/0052-n-queens-ii) |
 | [0077-combinations](https://github.com/sudhakar-1104/Leetcode/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/sudhakar-1104/Leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/sudhakar-1104/Leetcode/tree/master/0090-subsets-ii) |
@@ -578,4 +579,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sudhakar-1104/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Algorithm X
+|  |
+| ------- |
+| [0052-n-queens-ii](https://github.com/sudhakar-1104/Leetcode/tree/master/0052-n-queens-ii) |
 <!---LeetCode Topics End-->
